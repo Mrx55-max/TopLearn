@@ -1,0 +1,117 @@
+body {
+  direction: rtl;
+  margin: 0;
+  background: #f4f4f4;
+  color: #333;
+}
+header {
+  background: #4c526f;
+  color: white;
+  padding: 22px 6%;
+}
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #e0b56d;
+}
+nav {
+  margin-top: 18px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 13px;
+}
+.welcome {
+  background: #626b86;
+  color: white;
+  text-align: center;
+  padding: 65px 15px;
+}
+h1 {
+  font-size: 28px;
+}
+.welcome p {
+  line-height: 2;
+}
+.search {
+  margin: 25px auto;
+  max-width: 550px;
+  display: flex;
+}
+.search input {
+  flex: 1;
+  padding: 14px;
+  border: 0;
+}
+.search button {
+  padding: 12px 20px;
+  border: 0;
+  background: #b17b88;
+  color: white;
+}
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 55px;
+  margin-top: 35px;
+}
+.stats div {
+  line-height: 2;
+}
+.categories {
+  background: white;
+  padding: 20px;
+  text-align: center;
+}
+.categories a {
+  color: #555;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 13px;
+}
+main {
+  width: 88%;
+  margin: 40px auto;
+}
+h2 {
+  font-size: 22px;
+}
+.courses {
+  display: flex;
+  gap: 18px;
+}
+.course {
+  background: white;
+  padding: 20px;
+  flex: 1;
+  border: 1px solid #e6e2e8;
+}
+.course h3 {
+  font-size: 17px;
+}
+.course p {
+  color: #777;
+  font-size: 13px;
+  line-height: 2;
+}
+.course a {
+  color: #9b6575;
+  text-decoration: none;
+}
+footer {
+  background: #e6e2e8;
+  padding: 20px;
+  text-align: center;
+  color: #555;
+}
+@media (max-width: 760px) {
+  .courses {
+    display: block;
+  }
+
+  .course {
+    margin-bottom: 15px;
+  }
+}
